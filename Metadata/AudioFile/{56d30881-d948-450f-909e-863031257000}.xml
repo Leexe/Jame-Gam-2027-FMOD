@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{56d30881-d948-450f-909e-863031257000}">
+		<property name="assetPath">
+			<value>SFX/santadash.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1926984126984126</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>3425275839</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{4b2631e9-ed58-40ed-8805-fd6e897e3694}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{4b2631e9-ed58-40ed-8805-fd6e897e3694}">
+		<relationship name="assetMarkers">
+			<destination>{97097f9d-13d2-41a9-814f-1bcffaeb0a7a}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{2122a947-945a-42da-8e57-f0e1320c250c}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{97097f9d-13d2-41a9-814f-1bcffaeb0a7a}">
+		<property name="name">
+			<value>Candle</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{2122a947-945a-42da-8e57-f0e1320c250c}">
+		<property name="endSec">
+			<value>0.49997732426303854</value>
+		</property>
+	</object>
+</objects>

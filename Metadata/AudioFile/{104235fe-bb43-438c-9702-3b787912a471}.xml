@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{104235fe-bb43-438c-9702-3b787912a471}">
+		<property name="assetPath">
+			<value>SFX/timer.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.75</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>51507171</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{bee57f8e-a381-4189-827e-83628ceb88c0}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{bee57f8e-a381-4189-827e-83628ceb88c0}">
+		<relationship name="assetMarkers">
+			<destination>{c424fc72-c4c2-438b-86c5-5d6b267e8bc1}</destination>
+			<destination>{d13c639a-37b3-4d3c-90c3-99975f8516d4}</destination>
+			<destination>{8585d431-bb4b-44fd-8118-654a6c317da6}</destination>
+			<destination>{9ce9aeb7-df5c-44e2-92bc-430a4c81403f}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{c424fc72-c4c2-438b-86c5-5d6b267e8bc1}">
+		<property name="name">
+			<value>CatClock_Tok_09 (sfx_CatClock_Tok_09) + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d13c639a-37b3-4d3c-90c3-99975f8516d4}">
+		<property name="positionSec">
+			<value>0.5</value>
+		</property>
+		<property name="name">
+			<value>CatClock_Tik_09 (sfx_CatClock_Tik_09)</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{8585d431-bb4b-44fd-8118-654a6c317da6}">
+		<property name="positionSec">
+			<value>1</value>
+		</property>
+		<property name="name">
+			<value>CatClock_Tik_09 (sfx_CatClock_Tik_09)</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{9ce9aeb7-df5c-44e2-92bc-430a4c81403f}">
+		<property name="positionSec">
+			<value>1.5</value>
+		</property>
+		<property name="name">
+			<value>CatClock_Tik_09 (sfx_CatClock_Tik_09)</value>
+		</property>
+	</object>
+</objects>
