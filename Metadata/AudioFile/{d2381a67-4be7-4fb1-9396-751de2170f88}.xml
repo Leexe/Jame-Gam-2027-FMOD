@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{d2381a67-4be7-4fb1-9396-751de2170f88}">
+		<property name="assetPath">
+			<value>SFX/prefire.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.33036281179138322</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>4029771566</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{08f86d3e-cad4-4000-9a18-fb529597216f}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{08f86d3e-cad4-4000-9a18-fb529597216f}">
+		<relationship name="assetMarkers">
+			<destination>{19e7466b-8f54-41e7-a492-3582affcced8}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{19e7466b-8f54-41e7-a492-3582affcced8}">
+		<property name="name">
+			<value>Scope In</value>
+		</property>
+	</object>
+</objects>

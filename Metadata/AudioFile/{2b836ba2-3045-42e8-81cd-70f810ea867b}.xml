@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{2b836ba2-3045-42e8-81cd-70f810ea867b}">
+		<property name="assetPath">
+			<value>SFX/timeresume.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.8348299319727891</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>3797109926</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{53d22003-a637-482d-991d-48eb04d1f51f}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{53d22003-a637-482d-991d-48eb04d1f51f}">
+		<relationship name="assetMarkers">
+			<destination>{39e0f7a6-a61f-471c-9fb2-e323509901cf}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{39e0f7a6-a61f-471c-9fb2-e323509901cf}">
+		<property name="name">
+			<value>timestop</value>
+		</property>
+	</object>
+</objects>

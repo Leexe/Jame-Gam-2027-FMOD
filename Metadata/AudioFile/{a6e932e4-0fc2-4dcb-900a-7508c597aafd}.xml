@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{a6e932e4-0fc2-4dcb-900a-7508c597aafd}">
+		<property name="assetPath">
+			<value>SFX/gunshot.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1696371882086167</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>87857214</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{0497e809-49b6-4011-913b-9776b4b59966}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{0497e809-49b6-4011-913b-9776b4b59966}">
+		<relationship name="assetMarkers">
+			<destination>{76710151-6989-4791-b239-d96426d71b42}</destination>
+			<destination>{1ece6b35-be96-448b-b899-771dfa54eb50}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{76710151-6989-4791-b239-d96426d71b42}">
+		<property name="name">
+			<value>Sniper Shot</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{1ece6b35-be96-448b-b899-771dfa54eb50}">
+		<property name="positionSec">
+			<value>0.43303854875283448</value>
+		</property>
+		<property name="name">
+			<value>Scope Out</value>
+		</property>
+	</object>
+</objects>
