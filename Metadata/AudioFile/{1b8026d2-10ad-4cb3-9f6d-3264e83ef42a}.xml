@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{1b8026d2-10ad-4cb3-9f6d-3264e83ef42a}">
+		<property name="assetPath">
+			<value>SFX/Jump3.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.35267573696145127</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>311749164</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{b6108169-f2a9-4f81-9af1-18704a76301b}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{b6108169-f2a9-4f81-9af1-18704a76301b}">
+		<relationship name="assetMarkers">
+			<destination>{7cd72ab3-82ab-4d6d-9028-005e62b98e29}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{a270558b-150d-44ab-b69a-fcf380985425}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{7cd72ab3-82ab-4d6d-9028-005e62b98e29}">
+		<property name="name">
+			<value>cloth_jump_01 (sfx_mae_cloth_jump_01)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{a270558b-150d-44ab-b69a-fcf380985425}">
+		<property name="endSec">
+			<value>0.34818594104308392</value>
+		</property>
+	</object>
+</objects>

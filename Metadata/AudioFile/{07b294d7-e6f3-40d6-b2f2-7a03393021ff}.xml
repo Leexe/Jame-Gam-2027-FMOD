@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{07b294d7-e6f3-40d6-b2f2-7a03393021ff}">
+		<property name="assetPath">
+			<value>SFX/timestop.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.5580272108843536</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>660827744</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{34fdc7da-8845-4edc-87b0-3d179b2887b1}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{34fdc7da-8845-4edc-87b0-3d179b2887b1}">
+		<relationship name="assetMarkers">
+			<destination>{828f9016-e447-4cdf-9d95-e786734ee9a9}</destination>
+			<destination>{f1db5fed-fb8a-4670-b6e8-b20608b7c8ff}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{828f9016-e447-4cdf-9d95-e786734ee9a9}">
+		<property name="name">
+			<value>Envelope Burn + 360 + Track 5 (consolidated)</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{f1db5fed-fb8a-4670-b6e8-b20608b7c8ff}">
+		<property name="positionSec">
+			<value>0.093741496598639451</value>
+		</property>
+		<property name="name">
+			<value>grandfather_clock_spin (sfx_grandfather_clock_spin)</value>
+		</property>
+	</object>
+</objects>
