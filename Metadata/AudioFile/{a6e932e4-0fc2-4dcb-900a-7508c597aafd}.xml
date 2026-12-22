@@ -11,10 +11,10 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>1.1696371882086167</value>
+			<value>1.0178684807256235</value>
 		</property>
 		<property name="embeddedMetadataTagsHash">
-			<value>87857214</value>
+			<value>4273656551</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
@@ -25,21 +25,20 @@
 	</object>
 	<object class="MetadataTags" id="{0497e809-49b6-4011-913b-9776b4b59966}">
 		<relationship name="assetMarkers">
-			<destination>{76710151-6989-4791-b239-d96426d71b42}</destination>
-			<destination>{1ece6b35-be96-448b-b899-771dfa54eb50}</destination>
+			<destination>{4b49aaa0-3703-4b85-b389-2da6cf863e19}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{a0e0127d-26da-4d6b-85c2-36b0219ede5c}</destination>
 		</relationship>
 	</object>
-	<object class="AssetMarker" id="{76710151-6989-4791-b239-d96426d71b42}">
+	<object class="AssetMarker" id="{4b49aaa0-3703-4b85-b389-2da6cf863e19}">
 		<property name="name">
 			<value>Sniper Shot</value>
 		</property>
 	</object>
-	<object class="AssetMarker" id="{1ece6b35-be96-448b-b899-771dfa54eb50}">
-		<property name="positionSec">
-			<value>0.43303854875283448</value>
-		</property>
-		<property name="name">
-			<value>Scope Out</value>
+	<object class="LoopPoint" id="{a0e0127d-26da-4d6b-85c2-36b0219ede5c}">
+		<property name="endSec">
+			<value>1.0133786848072561</value>
 		</property>
 	</object>
 </objects>

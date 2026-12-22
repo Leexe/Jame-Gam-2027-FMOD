@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{1b932daa-adb2-4123-9525-f70b11b437d8}">
+		<property name="assetPath">
+			<value>SFX/shatter.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.727687074829932</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2230808679</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{1cafbe69-b8ec-48a0-9aad-cfbc88f3e1c6}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{1cafbe69-b8ec-48a0-9aad-cfbc88f3e1c6}">
+		<relationship name="assetMarkers">
+			<destination>{432ab8ab-3b3b-49ea-88b7-1fc5a919d3f6}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{6a9192e0-6b90-4299-89fd-d5804347e50f}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{432ab8ab-3b3b-49ea-88b7-1fc5a919d3f6}">
+		<property name="name">
+			<value>Track 10 (consolidated)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{6a9192e0-6b90-4299-89fd-d5804347e50f}">
+		<property name="endSec">
+			<value>0.7231972789115646</value>
+		</property>
+	</object>
+</objects>

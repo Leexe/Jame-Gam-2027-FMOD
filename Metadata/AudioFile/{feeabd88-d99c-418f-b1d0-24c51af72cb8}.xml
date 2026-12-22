@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{feeabd88-d99c-418f-b1d0-24c51af72cb8}">
+		<property name="assetPath">
+			<value>SFX/playersprint.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>5.6383900226757371</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2753231605</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{2f946ab5-214c-453b-a635-610337585c03}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{2f946ab5-214c-453b-a635-610337585c03}">
+		<relationship name="assetMarkers">
+			<destination>{3e764916-2236-450b-9102-ea481a2de040}</destination>
+			<destination>{ab7cde99-a5f6-406a-ac04-65fd9df01dd2}</destination>
+			<destination>{15569b25-c7ec-4bd9-9c1c-f59ef9e2dfbc}</destination>
+			<destination>{c48be4d7-6cfa-4057-b701-26221acf7251}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{a4e73bb1-36dc-48b8-8ab0-ab9219dfe989}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{3e764916-2236-450b-9102-ea481a2de040}">
+		<property name="name">
+			<value>857 #2 + Track 1 (consolidated) #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{ab7cde99-a5f6-406a-ac04-65fd9df01dd2}">
+		<property name="positionSec">
+			<value>0.7142857142857143</value>
+		</property>
+		<property name="name">
+			<value>Track 1 (consolidated) #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{15569b25-c7ec-4bd9-9c1c-f59ef9e2dfbc}">
+		<property name="positionSec">
+			<value>1.5803628117913833</value>
+		</property>
+		<property name="name">
+			<value>Track 1 (consolidated) #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{c48be4d7-6cfa-4057-b701-26221acf7251}">
+		<property name="positionSec">
+			<value>2.6964172335600907</value>
+		</property>
+		<property name="name">
+			<value>Track 1 (consolidated) #3</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{a4e73bb1-36dc-48b8-8ab0-ab9219dfe989}">
+		<property name="endSec">
+			<value>3.7053287981859411</value>
+		</property>
+	</object>
+</objects>
