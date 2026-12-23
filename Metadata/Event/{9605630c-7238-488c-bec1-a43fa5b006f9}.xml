@@ -172,17 +172,11 @@
 		<property name="overrideRange">
 			<value>true</value>
 		</property>
-		<property name="extentMode">
-			<value>1</value>
-		</property>
-		<property name="soundSize">
-			<value>460</value>
-		</property>
-		<property name="minimumExtent">
-			<value>360</value>
-		</property>
 		<property name="panBlend">
 			<value>0.799999952</value>
+		</property>
+		<property name="userStereoSeparation">
+			<value>0</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{eed14716-2e9f-43ac-a250-37a18c8a0e56}">
