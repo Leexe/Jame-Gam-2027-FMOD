@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{33dcc6c7-6579-49eb-a058-225ecc9703de}">
+		<property name="assetPath">
+			<value>SFX/elfdeath.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.3258956916099773</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2209606310</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{ecfd2093-b0b3-4a7e-9b8c-057602f7bb13}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{ecfd2093-b0b3-4a7e-9b8c-057602f7bb13}">
+		<relationship name="assetMarkers">
+			<destination>{c58f159a-5538-4232-9151-221cafb03af7}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{f0fe9d38-9329-461e-bd80-786cd58f2e35}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{c58f159a-5538-4232-9151-221cafb03af7}">
+		<property name="name">
+			<value>burn applied + Track 17 (consolidated)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{f0fe9d38-9329-461e-bd80-786cd58f2e35}">
+		<property name="endSec">
+			<value>0.75444444444444447</value>
+		</property>
+	</object>
+</objects>

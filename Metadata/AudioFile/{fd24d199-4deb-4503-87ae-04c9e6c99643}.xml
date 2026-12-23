@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{fd24d199-4deb-4503-87ae-04c9e6c99643}">
+		<property name="assetPath">
+			<value>SFX/hurtelf.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.39732426303854873</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>3797846790</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{3b0d823d-1a08-4890-a807-1854d7c8e355}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{3b0d823d-1a08-4890-a807-1854d7c8e355}">
+		<relationship name="assetMarkers">
+			<destination>{90d5fb74-b1bf-4c78-8857-94ff35f1e0c6}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{85337360-6ba0-4528-88c1-0639086b8ede}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{90d5fb74-b1bf-4c78-8857-94ff35f1e0c6}">
+		<property name="name">
+			<value>hurtdrd</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{85337360-6ba0-4528-88c1-0639086b8ede}">
+		<property name="endSec">
+			<value>0.39283446712018139</value>
+		</property>
+	</object>
+</objects>

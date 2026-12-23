@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{b96fb065-595f-4a65-afc7-a2691ef33ff8}">
+		<property name="assetPath">
+			<value>SFX/firepillar.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.1741043083900227</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>1353673170</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{bac48965-13c6-4aff-b2d5-8517c474e565}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{bac48965-13c6-4aff-b2d5-8517c474e565}">
+		<relationship name="assetMarkers">
+			<destination>{bfda9306-bb92-4296-ba1c-6efc3a165ac6}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{f3c25338-df8a-45ff-9f38-2468f1b94351}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{bfda9306-bb92-4296-ba1c-6efc3a165ac6}">
+		<property name="name">
+			<value>burn applied</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{f3c25338-df8a-45ff-9f38-2468f1b94351}">
+		<property name="endSec">
+			<value>0.26782312925170065</value>
+		</property>
+	</object>
+</objects>
