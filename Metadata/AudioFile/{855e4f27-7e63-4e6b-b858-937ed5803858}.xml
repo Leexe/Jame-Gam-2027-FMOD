@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{855e4f27-7e63-4e6b-b858-937ed5803858}">
+		<property name="assetPath">
+			<value>SFX/santaending.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>14.654603174603174</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2970228729</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{8a63005e-9575-4166-aaf0-f5140520352b}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{8a63005e-9575-4166-aaf0-f5140520352b}">
+		<relationship name="assetMarkers">
+			<destination>{ee9d5c2c-b7b3-4853-843f-5aef31bd856c}</destination>
+			<destination>{b9614256-d528-4844-87fa-d9e78426a2e4}</destination>
+			<destination>{d1709540-cc4f-4f55-b76d-f26b5f33d670}</destination>
+			<destination>{9e79b5cd-d509-490d-b98b-0f8778294761}</destination>
+			<destination>{2746c625-ec7d-4a6d-9064-bae3d876ac50}</destination>
+			<destination>{806cd77e-3d7a-4c3e-a167-a9fa17231838}</destination>
+			<destination>{d2e8e9f7-ee74-4201-903a-d5e201a2568c}</destination>
+			<destination>{9b6a4367-6690-458c-b06e-d1c9eb415bbb}</destination>
+			<destination>{9b968475-5d36-4def-a3dc-2d6a01dc5aeb}</destination>
+			<destination>{d878b251-7244-4f67-bc81-58f8e441303b}</destination>
+			<destination>{95db72ab-598c-4eb4-8327-a06021aafe8f}</destination>
+			<destination>{e0aa8dd8-9b74-4915-8b00-a4b3edb67f48}</destination>
+			<destination>{8b914d15-0ddf-41c6-b324-23ccbc560a20}</destination>
+			<destination>{74541f10-3d19-410b-811b-d8986f6c98f7}</destination>
+			<destination>{c04a8164-864b-4902-9a7a-72f65de37f88}</destination>
+			<destination>{1930d749-7cb0-4a55-b3ae-58a18d25940e}</destination>
+			<destination>{e8313f05-44bb-4814-a0b1-f50414c8fd2c}</destination>
+			<destination>{d02b49d2-fcb2-4045-9827-c82c0955cd4f}</destination>
+			<destination>{91a67297-0a8b-4ccd-be5b-924be1f42b58}</destination>
+			<destination>{a4bbd373-b84b-4e24-875b-3dacfc55ecce}</destination>
+			<destination>{b94ebd8a-e58d-4b84-868a-7993955ac7eb}</destination>
+			<destination>{780936c8-c583-4750-b5ce-383f1b5b8195}</destination>
+			<destination>{c11c101d-8a36-47c2-9917-fa3c78e36dea}</destination>
+			<destination>{a9e32521-48be-4b82-ae9e-fd0340e67b20}</destination>
+			<destination>{d35fa424-feb8-4462-a4ef-1f728a1adec5}</destination>
+			<destination>{a4f1afa7-a101-4fa5-8038-bbf12642a934}</destination>
+			<destination>{f112cfb9-e884-4f3c-9b7a-85590e97f8bc}</destination>
+			<destination>{f4885aa9-3ccd-4e8b-920e-0c1fb50542c2}</destination>
+			<destination>{6920edbd-390b-4071-b5c1-633214d1ecf0}</destination>
+			<destination>{0e550bd4-d8ce-44c3-9c5a-2e04cfa6d44e}</destination>
+			<destination>{995eabb3-de1f-48ac-b7e4-2bee11bad8e3}</destination>
+			<destination>{99dfad8d-be52-4318-bc2a-55b6d9607129}</destination>
+			<destination>{938f20b4-3a6c-4bf3-b59d-73e1608cbe45}</destination>
+			<destination>{72b23e8e-41b1-4d62-ac1f-4129c972c328}</destination>
+			<destination>{75067a8a-19cc-42de-8540-e56c60d43a7f}</destination>
+			<destination>{15ef32d0-46bb-4d20-95e6-3af335268302}</destination>
+			<destination>{a8424f55-e1ec-45bd-a680-b906e804a906}</destination>
+			<destination>{5004feb4-a164-4e4d-a374-de820aeadf20}</destination>
+			<destination>{1863ad7c-0f68-4c10-9605-66c1a50f5f29}</destination>
+			<destination>{624e8116-9f8b-448f-a051-8db5442e4f96}</destination>
+			<destination>{29f58aeb-2d7f-4764-8bbd-d99939fb1db8}</destination>
+			<destination>{6893963d-b412-4777-8f1b-cee78bc4d1d7}</destination>
+			<destination>{41fe912a-7802-401c-bdb7-c26fa8576a4d}</destination>
+			<destination>{27f2f24a-4438-4272-9080-d0099091abb7}</destination>
+			<destination>{4d8e46c2-3f2e-4b28-9087-628299d7c935}</destination>
+			<destination>{776d64ac-a0f0-49fb-9c04-e2aa20b176df}</destination>
+			<destination>{42f3f3e6-cb46-4367-aa8d-60af382edd1a}</destination>
+			<destination>{22e7acb9-c3ee-441a-8cc4-03e2d6062a9f}</destination>
+			<destination>{67360e3e-f324-43c2-8865-63617f3daf8f}</destination>
+			<destination>{721b2698-bd57-4a9b-ac50-943768e7ed62}</destination>
+			<destination>{b0393d1f-c02a-4dc5-8839-30974d57e225}</destination>
+			<destination>{cfd8b829-fe2b-47fd-ae01-d43fe11843b7}</destination>
+			<destination>{629ce4b1-bc39-447f-a741-8904d25d6d5b}</destination>
+			<destination>{d474a03d-8ca9-4844-9e28-426dddd6b760}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{ee50f6c9-8a06-4977-9baa-06c6ec65f237}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{ee9d5c2c-b7b3-4853-843f-5aef31bd856c}">
+		<property name="positionSec">
+			<value>0.090453514739229024</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{b9614256-d528-4844-87fa-d9e78426a2e4}">
+		<property name="positionSec">
+			<value>0.11512471655328799</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d1709540-cc4f-4f55-b76d-f26b5f33d670}">
+		<property name="positionSec">
+			<value>0.12335600907029479</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{9e79b5cd-d509-490d-b98b-0f8778294761}">
+		<property name="positionSec">
+			<value>0.13158730158730159</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{2746c625-ec7d-4a6d-9064-bae3d876ac50}">
+		<property name="positionSec">
+			<value>0.17269841269841271</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{806cd77e-3d7a-4c3e-a167-a9fa17231838}">
+		<property name="positionSec">
+			<value>0.51809523809523805</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d2e8e9f7-ee74-4201-903a-d5e201a2568c}">
+		<property name="positionSec">
+			<value>0.96217687074829927</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{9b6a4367-6690-458c-b06e-d1c9eb415bbb}">
+		<property name="positionSec">
+			<value>1.6200680272108843</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{9b968475-5d36-4def-a3dc-2d6a01dc5aeb}">
+		<property name="positionSec">
+			<value>1.6611791383219954</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d878b251-7244-4f67-bc81-58f8e441303b}">
+		<property name="positionSec">
+			<value>1.7023129251700679</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{95db72ab-598c-4eb4-8327-a06021aafe8f}">
+		<property name="positionSec">
+			<value>1.7187528344671201</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{e0aa8dd8-9b74-4915-8b00-a4b3edb67f48}">
+		<property name="positionSec">
+			<value>1.7269841269841271</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{8b914d15-0ddf-41c6-b324-23ccbc560a20}">
+		<property name="positionSec">
+			<value>1.7763265306122449</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{74541f10-3d19-410b-811b-d8986f6c98f7}">
+		<property name="positionSec">
+			<value>2.1792743764172338</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{c04a8164-864b-4902-9a7a-72f65de37f88}">
+		<property name="positionSec">
+			<value>2.615124716553288</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{1930d749-7cb0-4a55-b3ae-58a18d25940e}">
+		<property name="positionSec">
+			<value>3.4128344671201813</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{e8313f05-44bb-4814-a0b1-f50414c8fd2c}">
+		<property name="positionSec">
+			<value>3.4210430839002268</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d02b49d2-fcb2-4045-9827-c82c0955cd4f}">
+		<property name="positionSec">
+			<value>3.4292743764172338</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{91a67297-0a8b-4ccd-be5b-924be1f42b58}">
+		<property name="positionSec">
+			<value>3.4375056689342403</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{a4bbd373-b84b-4e24-875b-3dacfc55ecce}">
+		<property name="positionSec">
+			<value>3.4457142857142857</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{b94ebd8a-e58d-4b84-868a-7993955ac7eb}">
+		<property name="positionSec">
+			<value>3.8486848072562356</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{780936c8-c583-4750-b5ce-383f1b5b8195}">
+		<property name="positionSec">
+			<value>4.2927664399092968</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{c11c101d-8a36-47c2-9917-fa3c78e36dea}">
+		<property name="positionSec">
+			<value>4.7039455782312922</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{a9e32521-48be-4b82-ae9e-fd0340e67b20}">
+		<property name="positionSec">
+			<value>5.106916099773243</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d35fa424-feb8-4462-a4ef-1f728a1adec5}">
+		<property name="positionSec">
+			<value>5.1315873015873015</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{a4f1afa7-a101-4fa5-8038-bbf12642a934}">
+		<property name="positionSec">
+			<value>5.1480272108843534</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{f112cfb9-e884-4f3c-9b7a-85590e97f8bc}">
+		<property name="positionSec">
+			<value>5.1562585034013608</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{f4885aa9-3ccd-4e8b-920e-0c1fb50542c2}">
+		<property name="positionSec">
+			<value>5.1726984126984128</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{6920edbd-390b-4071-b5c1-633214d1ecf0}">
+		<property name="positionSec">
+			<value>5.1809297052154193</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{0e550bd4-d8ce-44c3-9c5a-2e04cfa6d44e}">
+		<property name="positionSec">
+			<value>5.2138095238095241</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{995eabb3-de1f-48ac-b7e4-2bee11bad8e3}">
+		<property name="positionSec">
+			<value>5.24671201814059</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{99dfad8d-be52-4318-bc2a-55b6d9607129}">
+		<property name="positionSec">
+			<value>5.6578911564625853</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{938f20b4-3a6c-4bf3-b59d-73e1608cbe45}">
+		<property name="positionSec">
+			<value>6.0608616780045352</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{72b23e8e-41b1-4d62-ac1f-4129c972c328}">
+		<property name="positionSec">
+			<value>6.143083900226757</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{75067a8a-19cc-42de-8540-e56c60d43a7f}">
+		<property name="positionSec">
+			<value>6.1595464852607709</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{15ef32d0-46bb-4d20-95e6-3af335268302}">
+		<property name="positionSec">
+			<value>6.2006575963718822</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{a8424f55-e1ec-45bd-a680-b906e804a906}">
+		<property name="positionSec">
+			<value>6.6529705215419499</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{5004feb4-a164-4e4d-a374-de820aeadf20}">
+		<property name="positionSec">
+			<value>7.1957142857142857</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{1863ad7c-0f68-4c10-9605-66c1a50f5f29}">
+		<property name="positionSec">
+			<value>7.2450566893424035</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{624e8116-9f8b-448f-a051-8db5442e4f96}">
+		<property name="positionSec">
+			<value>7.2697278911564629</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{29f58aeb-2d7f-4764-8bbd-d99939fb1db8}">
+		<property name="positionSec">
+			<value>7.3273015873015872</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{6893963d-b412-4777-8f1b-cee78bc4d1d7}">
+		<property name="positionSec">
+			<value>7.4095464852607709</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{41fe912a-7802-401c-bdb7-c26fa8576a4d}">
+		<property name="positionSec">
+			<value>7.74671201814059</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{27f2f24a-4438-4272-9080-d0099091abb7}">
+		<property name="positionSec">
+			<value>7.9605215419501132</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{4d8e46c2-3f2e-4b28-9087-628299d7c935}">
+		<property name="positionSec">
+			<value>8.1907936507936512</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{776d64ac-a0f0-49fb-9c04-e2aa20b176df}">
+		<property name="positionSec">
+			<value>8.3881632653061224</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{42f3f3e6-cb46-4367-aa8d-60af382edd1a}">
+		<property name="positionSec">
+			<value>8.6348752834467124</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{22e7acb9-c3ee-441a-8cc4-03e2d6062a9f}">
+		<property name="positionSec">
+			<value>8.8569160997732421</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{67360e3e-f324-43c2-8865-63617f3daf8f}">
+		<property name="positionSec">
+			<value>9.1611791383219963</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{721b2698-bd57-4a9b-ac50-943768e7ed62}">
+		<property name="positionSec">
+			<value>9.4819047619047616</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{b0393d1f-c02a-4dc5-8839-30974d57e225}">
+		<property name="positionSec">
+			<value>9.8684126984126976</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{cfd8b829-fe2b-47fd-ae01-d43fe11843b7}">
+		<property name="positionSec">
+			<value>10.328956916099774</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{629ce4b1-bc39-447f-a741-8904d25d6d5b}">
+		<property name="positionSec">
+			<value>10.337165532879819</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3 + ...</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{d474a03d-8ca9-4844-9e28-426dddd6b760}">
+		<property name="positionSec">
+			<value>10.419410430839003</value>
+		</property>
+		<property name="name">
+			<value>The DELTARUNE Soundfont #3</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{ee50f6c9-8a06-4977-9baa-06c6ec65f237}">
+		<property name="endSec">
+			<value>13.421020408163265</value>
+		</property>
+	</object>
+</objects>
