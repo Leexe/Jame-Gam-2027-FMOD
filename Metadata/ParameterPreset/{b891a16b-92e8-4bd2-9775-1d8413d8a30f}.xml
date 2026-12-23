@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="ParameterPreset" id="{b891a16b-92e8-4bd2-9775-1d8413d8a30f}">
+		<property name="name">
+			<value>Timeslow</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c7fd4c43-9b0b-4802-a46d-7fa125fe10db}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{09360acb-2041-4025-9e2e-1d3c430e1b48}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{09360acb-2041-4025-9e2e-1d3c430e1b48}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{6500b8d9-8167-4e47-91e3-40427f04b375}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{6500b8d9-8167-4e47-91e3-40427f04b375}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>cursorPosition</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.47999998927116394</value>
+		</property>
+		<property name="speedDescending">
+			<value>0.47999998927116394</value>
+		</property>
+		<property name="asymmetric">
+			<value>true</value>
+		</property>
+	</object>
+</objects>
