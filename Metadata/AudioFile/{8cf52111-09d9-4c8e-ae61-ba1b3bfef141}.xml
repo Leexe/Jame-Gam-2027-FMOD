@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{8cf52111-09d9-4c8e-ae61-ba1b3bfef141}">
+		<property name="assetPath">
+			<value>SFX/santaring.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.2053514739229025</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2585049800</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{498d1010-66d9-4a8e-a7d2-dad3426898d6}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{498d1010-66d9-4a8e-a7d2-dad3426898d6}">
+		<relationship name="assetMarkers">
+			<destination>{104cce8e-1225-4d6b-8088-926f97a8bd5e}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{50496418-5355-4385-a134-3428c81e73ce}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{104cce8e-1225-4d6b-8088-926f97a8bd5e}">
+		<property name="name">
+			<value>Track 32 (consolidated)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{50496418-5355-4385-a134-3428c81e73ce}">
+		<property name="endSec">
+			<value>0.66961451247165538</value>
+		</property>
+	</object>
+</objects>

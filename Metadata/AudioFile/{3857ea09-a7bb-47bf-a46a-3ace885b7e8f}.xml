@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{3857ea09-a7bb-47bf-a46a-3ace885b7e8f}">
+		<property name="assetPath">
+			<value>SFX/santabutton.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.3750113378684807</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>1257965710</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{85098092-b44c-4360-ba99-66edf5869a45}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{85098092-b44c-4360-ba99-66edf5869a45}">
+		<relationship name="assetMarkers">
+			<destination>{60712c99-f9be-4763-b185-0fe3567db89c}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{24aab295-ea68-4d59-878d-bc0433d7ce1a}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{60712c99-f9be-4763-b185-0fe3567db89c}">
+		<property name="name">
+			<value>Sniper Shot + Track 32 (consolidated) #2</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{24aab295-ea68-4d59-878d-bc0433d7ce1a}">
+		<property name="endSec">
+			<value>0.42854875283446714</value>
+		</property>
+	</object>
+</objects>
