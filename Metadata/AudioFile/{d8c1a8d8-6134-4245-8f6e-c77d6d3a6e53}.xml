@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{d8c1a8d8-6134-4245-8f6e-c77d6d3a6e53}">
+		<property name="assetPath">
+			<value>SFX/fireball.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.8214285714285714</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>1928624925</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{d84bfaf5-2dc0-4a1b-bd64-8fb9c432b7e6}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{d84bfaf5-2dc0-4a1b-bd64-8fb9c432b7e6}">
+		<relationship name="assetMarkers">
+			<destination>{6bd6d4cb-20fc-4cc6-829d-8807b7472f74}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{cf9ee10e-29e3-4de8-9736-5206fd68ac03}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{6bd6d4cb-20fc-4cc6-829d-8807b7472f74}">
+		<property name="name">
+			<value>Fire and Explosions C-4 + bubble ring</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{cf9ee10e-29e3-4de8-9736-5206fd68ac03}">
+		<property name="endSec">
+			<value>0.22319727891156463</value>
+		</property>
+	</object>
+</objects>

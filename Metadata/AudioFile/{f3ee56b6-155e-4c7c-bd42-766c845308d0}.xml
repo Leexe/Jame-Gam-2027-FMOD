@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{f3ee56b6-155e-4c7c-bd42-766c845308d0}">
+		<property name="assetPath">
+			<value>SFX/santaexplode.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>3.2232199546485263</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>2534981128</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{5d4381cd-81ca-41e5-a4d3-e07c66196610}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{5d4381cd-81ca-41e5-a4d3-e07c66196610}">
+		<relationship name="assetMarkers">
+			<destination>{30d00276-bb45-4923-9dc5-ddcbf6965e04}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{49b5c89a-a767-4619-b518-83c0f0be656f}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{30d00276-bb45-4923-9dc5-ddcbf6965e04}">
+		<property name="name">
+			<value>Track 26 (consolidated)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{49b5c89a-a767-4619-b518-83c0f0be656f}">
+		<property name="endSec">
+			<value>1.2544444444444445</value>
+		</property>
+	</object>
+</objects>

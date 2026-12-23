@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.04.00">
-	<object class="AudioFile" id="{a6e932e4-0fc2-4dcb-900a-7508c597aafd}">
+	<object class="AudioFile" id="{bef92aeb-2b0d-4f7b-8f5f-417fe49050b1}">
 		<property name="assetPath">
-			<value>SFX/gunshot.wav</value>
+			<value>SFX/Step 3.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.100000000000001</value>
@@ -11,34 +11,34 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>1.0178684807256235</value>
+			<value>0.33036281179138322</value>
 		</property>
 		<property name="embeddedMetadataTagsHash">
-			<value>4273656551</value>
+			<value>1665892898</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
 		</relationship>
 		<relationship name="metadataTags">
-			<destination>{0497e809-49b6-4011-913b-9776b4b59966}</destination>
+			<destination>{100c9c87-ce46-472e-9548-16a59b36639d}</destination>
 		</relationship>
 	</object>
-	<object class="MetadataTags" id="{0497e809-49b6-4011-913b-9776b4b59966}">
+	<object class="MetadataTags" id="{100c9c87-ce46-472e-9548-16a59b36639d}">
 		<relationship name="assetMarkers">
-			<destination>{4b49aaa0-3703-4b85-b389-2da6cf863e19}</destination>
+			<destination>{18c8919c-ff03-4716-baea-5bf25eb9843a}</destination>
 		</relationship>
 		<relationship name="loopPoint">
-			<destination>{a0e0127d-26da-4d6b-85c2-36b0219ede5c}</destination>
+			<destination>{caf732ef-6141-4613-a63d-2a23cee97ee6}</destination>
 		</relationship>
 	</object>
-	<object class="AssetMarker" id="{4b49aaa0-3703-4b85-b389-2da6cf863e19}">
+	<object class="AssetMarker" id="{18c8919c-ff03-4716-baea-5bf25eb9843a}">
 		<property name="name">
-			<value>Sniper Shot</value>
+			<value>npc_concrete_walk_03 (sfx_npc_concrete_walk_03)</value>
 		</property>
 	</object>
-	<object class="LoopPoint" id="{a0e0127d-26da-4d6b-85c2-36b0219ede5c}">
+	<object class="LoopPoint" id="{caf732ef-6141-4613-a63d-2a23cee97ee6}">
 		<property name="endSec">
-			<value>1.0133786848072561</value>
+			<value>0.29909297052154193</value>
 		</property>
 	</object>
 </objects>

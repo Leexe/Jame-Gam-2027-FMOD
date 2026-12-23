@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{f349c6b9-e44e-4b09-b625-ad49fbc1b6e7}">
+		<property name="assetPath">
+			<value>SFX/krampusdeath.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>4.4330385487528341</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>1439971458</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{74d4a5fa-d81f-4971-b0f3-209fb0451f55}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{74d4a5fa-d81f-4971-b0f3-209fb0451f55}">
+		<relationship name="assetMarkers">
+			<destination>{f6bc1e80-e8f9-44a5-a3a6-ab5b105eb127}</destination>
+			<destination>{117185a3-62d0-4081-945c-21590c646241}</destination>
+			<destination>{811e25f4-a212-425e-b390-c5c7e6c22381}</destination>
+			<destination>{cd0bdb19-3535-4ea2-8bf3-ef15ac8cc054}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{d9142c67-66e1-4453-9281-a86d7a7a538a}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{f6bc1e80-e8f9-44a5-a3a6-ab5b105eb127}">
+		<property name="name">
+			<value>Fire and Explosions Blast Fire Heavy Crackle</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{117185a3-62d0-4081-945c-21590c646241}">
+		<property name="positionSec">
+			<value>0.026780045351473922</value>
+		</property>
+		<property name="name">
+			<value>Touhou #2</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{811e25f4-a212-425e-b390-c5c7e6c22381}">
+		<property name="positionSec">
+			<value>0.031247165532879817</value>
+		</property>
+		<property name="name">
+			<value>Touhou #2</value>
+		</property>
+	</object>
+	<object class="AssetMarker" id="{cd0bdb19-3535-4ea2-8bf3-ef15ac8cc054}">
+		<property name="positionSec">
+			<value>0.035714285714285712</value>
+		</property>
+		<property name="name">
+			<value>Touhou #2</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{d9142c67-66e1-4453-9281-a86d7a7a538a}">
+		<property name="endSec">
+			<value>1.7142630385487527</value>
+		</property>
+	</object>
+</objects>

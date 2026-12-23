@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{501e2e32-4170-4692-896f-a5e7b967a7c1}">
+		<property name="assetPath">
+			<value>SFX/Step 5.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.37945578231292515</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>647275231</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{fcadaa1b-3ca4-4edf-a0ab-9a9bad982473}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{fcadaa1b-3ca4-4edf-a0ab-9a9bad982473}">
+		<relationship name="assetMarkers">
+			<destination>{3cbd3836-9712-405c-8b39-9072109b18d6}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{0e8de86f-3ac6-46e5-8019-7db89bd28c2f}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{3cbd3836-9712-405c-8b39-9072109b18d6}">
+		<property name="name">
+			<value>npc_concrete_walk_07 (sfx_npc_concrete_walk_07)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{0e8de86f-3ac6-46e5-8019-7db89bd28c2f}">
+		<property name="endSec">
+			<value>0.29909297052154193</value>
+		</property>
+	</object>
+</objects>

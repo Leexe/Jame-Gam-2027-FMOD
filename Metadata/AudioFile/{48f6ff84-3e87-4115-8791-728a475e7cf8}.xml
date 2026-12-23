@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{48f6ff84-3e87-4115-8791-728a475e7cf8}">
+		<property name="assetPath">
+			<value>SFX/shine.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.100000000000001</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.5089342403628119</value>
+		</property>
+		<property name="embeddedMetadataTagsHash">
+			<value>1957560772</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{8b5cdd13-c1c9-488b-b4f2-2ec03f8a30fd}</destination>
+		</relationship>
+		<relationship name="metadataTags">
+			<destination>{67bc0c49-35ac-46c1-aa02-43a44f65a354}</destination>
+		</relationship>
+	</object>
+	<object class="MetadataTags" id="{67bc0c49-35ac-46c1-aa02-43a44f65a354}">
+		<relationship name="assetMarkers">
+			<destination>{6e842cfc-aca3-4e5b-934c-1de9c6e3e783}</destination>
+		</relationship>
+		<relationship name="loopPoint">
+			<destination>{3d786c80-83d7-4a43-8ec5-44c515e888ac}</destination>
+		</relationship>
+	</object>
+	<object class="AssetMarker" id="{6e842cfc-aca3-4e5b-934c-1de9c6e3e783}">
+		<property name="name">
+			<value>Track 29 (consolidated)</value>
+		</property>
+	</object>
+	<object class="LoopPoint" id="{3d786c80-83d7-4a43-8ec5-44c515e888ac}">
+		<property name="endSec">
+			<value>0.53569160997732423</value>
+		</property>
+	</object>
+</objects>
